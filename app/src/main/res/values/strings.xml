@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Music</string>
+    <string name="song_title_placeholder">Song Title</string>
+    <string name="artist_name_placeholder">Artist Name</string>
+    <string name="content_description_album_art">Album Art</string>
+    <string name="content_description_play_pause">Play or Pause</string>
+</resources>

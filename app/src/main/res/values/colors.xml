@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Retro Pink Background from your image -->
+    <color name="background_pink">#F8BBD0</color>
+    <color name="surface_retro">#FCE4EC</color>
+
+    <!-- Cassette Accent Colors -->
+    <color name="cassette_blue">#1976D2</color>
+    <color name="cassette_red">#E53935</color>
+    <color name="cassette_green">#43A047</color>
+    <color name="cassette_orange">#FB8C00</color>
+
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#546E7A</color>
+</resources>

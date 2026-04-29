@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Music" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main theme colors -->
+        <item name="colorPrimary">@color/cassette_red</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/cassette_orange</item>
+
+        <item name="android:windowBackground">@color/background_pink</item>
+        <item name="android:statusBarColor">@color/background_pink</item>
+        <item name="android:navigationBarColor">@color/surface_retro</item>
+    </style>
+
+    <style name="Theme.Music" parent="Base.Theme.Music" />
+</resources>
